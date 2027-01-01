@@ -13,4 +13,4 @@ You can also open `popup.html` directly in a browser to preview the design. The 
 
 ## Working audio extraction
 
-[Get the working Audio Extractor extension in the Chrome Web Store](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk). The demo in this folder is a separate interface example.
+[Get the working Audio Extractor extension in the Chrome Web Store](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=mov-to-m4a-converter&utm_content=text). The demo in this folder is a separate interface example.
