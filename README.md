@@ -2,9 +2,9 @@
 
 Convert MOV to M4A in Chrome with Audio Extractor. Save audio from a local camera or phone video as a stereo AAC file, with a choice of bitrate and an optional start/end range. The finished M4A downloads directly from the extension's workspace.
 
-Download: https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github
+Download: [https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=mov-to-m4a-converter&utm_content=text)
 
-[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)
+[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=mov-to-m4a-converter&utm_content=text)
 
 ## A separate audio copy of a MOV recording
 
@@ -36,4 +36,4 @@ The installed extension includes its conversion engine and works offline. Proces
 
 The soundtrack needs a supported audio codec. The extension exports the marked default audio track, falling back to the first audio track, and produces stereo output. Chrome handles preview playback separately from the extraction engine, so a video preview warning can appear even when its soundtrack can be converted.
 
-**[Open Audio Extractor in the Chrome Web Store](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)**
+**[Open Audio Extractor in the Chrome Web Store](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=mov-to-m4a-converter&utm_content=text)**
